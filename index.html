@@ -504,7 +504,7 @@
   const dots = document.getElementById('dots');
   let index = 0;
   // One case study: no arrows or dots.
-  if (slides < 2) document.querySelectorAll('.arrow, #dots').forEach(el => el.hidden = true);
+  if (slides < 2) document.querySelectorAll('.arrow, #dots').forEach(el => { el.style.display = 'none'; });
   for (let i = 0; i < slides; i++){
     const d = document.createElement('button');
     d.type = 'button'; d.setAttribute('aria-label', 'Slide ' + (i + 1));
