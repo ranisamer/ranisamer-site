@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rani Samer — Digital Marketing Specialist</title>
+<meta name="description" content="Rani Samer — Digital Marketing Specialist in Dubai. Performance marketing, social media, CRM automation and e-commerce growth.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0e0d0b; --bg2:#141310; --card:#1a1814; --card2:#211e19;
+    --line:rgba(255,255,255,.07); --line2:rgba(201,168,106,.22);
+    --text:#ece7de; --muted:#9a948a; --gold:#c9a86a; --gold2:#e2c48a;
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,sans-serif;color:var(--text);line-height:1.6;
+    background:radial-gradient(1200px 600px at 15% -5%,#2a2419 0%,transparent 60%),
+               radial-gradient(900px 500px at 90% 30%,#1d1a14 0%,transparent 60%),var(--bg);
+    min-height:100vh;-webkit-font-smoothing:antialiased;
+  }
+  html[lang="ar"] body{font-family:'Cairo','Inter',sans-serif}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  section{padding:56px 0}
+  h1,h2,h3{font-family:'Playfair Display',serif;font-weight:600;letter-spacing:-.01em}
+  html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{font-family:'Cairo',serif;font-weight:700}
+  h2{font-size:clamp(26px,3.4vw,36px);line-height:1.15}
+  .eyebrow{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  html[lang="ar"] .eyebrow{letter-spacing:0;font-size:12px}
+  .muted{color:var(--muted)}
+  .card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+  .icon{width:18px;height:18px;stroke:var(--gold);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .icon-ring{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(201,168,106,.08);border:1px solid var(--line2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;font-size:13px;font-weight:500;text-decoration:none;transition:.2s}
+  .btn-gold{background:var(--gold);color:#1a150c}
+  .btn-gold:hover{background:var(--gold2)}
+  .btn-ghost{border:1px solid var(--line);color:var(--text)}
+  .btn-ghost:hover{border-color:var(--gold)}
+  .chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:12.5px;color:#d9d3c8}
+  .chip .dot{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-size:9px;font-weight:700;background:#2a261f;color:var(--gold)}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+
+  /* lang toggle */
+  .lang{position:fixed;top:16px;inset-inline-end:20px;z-index:50;background:rgba(20,19,16,.85);backdrop-filter:blur(8px);border:1px solid var(--line);color:var(--text);padding:6px 14px;border-radius:999px;font-size:13px;cursor:pointer;font-family:'Cairo','Inter',sans-serif}
+  .lang:hover{border-color:var(--gold)}
+
+  /* hero */
+  .hero{padding-top:80px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+  .hero h1{font-size:clamp(44px,6.5vw,68px);line-height:1}
+  .hero .eyebrow{margin:14px 0 10px}
+  .hero .tags{font-size:14px;color:#d6d0c5}
+  .hero .loc{font-size:13px;color:var(--muted);margin-bottom:18px}
+  .hero p.lead{color:#b8b2a7;max-width:470px;font-size:15px;margin-bottom:26px}
+  .hero .actions{display:flex;gap:12px;flex-wrap:wrap}
+  .portrait{width:100%;max-width:300px;aspect-ratio:4/5;justify-self:end;border-radius:20px;overflow:hidden;border:1px solid var(--line2);background:linear-gradient(160deg,#3a2a1a,#1a1510);box-shadow:0 30px 60px -20px rgba(0,0,0,.8),0 0 0 6px rgba(201,168,106,.04)}
+  .portrait img{width:100%;height:100%;object-fit:cover;display:block}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding-top:10px}
+  .stat{padding:22px 18px}
+  .stat .num{font-family:'Playfair Display',serif;font-size:28px;margin:18px 0 4px}
+  html[dir="rtl"] .stat .num{text-align:right}
+  html[lang="ar"] .hero h1{line-height:1.3}
+  .stat .lbl{font-size:12px;color:var(--muted)}
+
+  /* value */
+  .value{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:start}
+  .value .eyebrow{margin:12px 0 22px;color:#cfc9be;letter-spacing:.25em}
+  .value p{color:#b0aa9f;font-size:15px}
+  .pillars{display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+  .pillars > div{padding:22px 18px;border-bottom:1px solid var(--line)}
+  .pillars > div:nth-child(odd){border-inline-end:1px solid var(--line)}
+  .pillars > div:nth-last-child(-n+2){border-bottom:0}
+  .pillars .eyebrow{display:block;margin:12px 0 4px;font-size:9px}
+  .pillars .t{font-size:13px;color:#d6d0c5}
+
+  /* impact */
+  .sec-head{margin-bottom:28px}
+  .sec-head .eyebrow{display:block;margin-top:10px}
+  .sec-head p{margin-top:14px;max-width:560px;color:var(--muted);font-size:14px}
+  .impact{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .imp{padding:18px}
+  .imp-top{display:flex;gap:14px;align-items:flex-start;margin-bottom:22px}
+  .imp-top .icon-ring{width:52px;height:52px;flex:none}
+  .imp-top h3{font-family:'Inter',sans-serif;font-size:14px;font-weight:600}
+  html[lang="ar"] .imp-top h3{font-family:'Cairo',sans-serif}
+  .imp-top p{font-size:12.5px;color:var(--muted);line-height:1.5}
+  .imp-top .n{margin-inline-start:auto;font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+  .imp .eyebrow{display:block;color:#cfc9be;font-size:9px;margin-bottom:4px}
+  .imp .blk{margin-bottom:16px;font-size:12.5px;color:#a8a296}
+  .outcome{background:rgba(201,168,106,.05);border:1px solid var(--line2);border-radius:12px;padding:12px 14px}
+  .outcome .eyebrow{color:var(--gold)}
+  .outcome div:last-child{color:var(--gold2);font-size:13px}
+
+  /* case studies */
+  .carousel{position:relative;padding:0 40px}
+  .viewport{overflow:hidden;border-radius:20px}
+  .track{display:flex;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+  .slide{min-width:100%;padding:28px;display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;background:linear-gradient(160deg,#25211b,#17150f);border:1px solid var(--line)}
+  .slide .name{display:flex;gap:16px;align-items:flex-start}
+  .slide .name .icon-ring{width:48px;height:48px;flex:none}
+  .slide h3{font-family:'Inter',sans-serif;font-size:28px;font-weight:700;line-height:1.1;margin:6px 0 12px}
+  html[lang="ar"] .slide h3{font-family:'Cairo',sans-serif}
+  .slide .goal{font-size:13.5px;color:#b0aa9f}
+  .cs-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .cs-box{background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:12.5px;color:#a8a296}
+  .cs-box .eyebrow{display:block;color:#cfc9be;margin-bottom:8px;font-size:9px}
+  .results{grid-column:1/-1}
+  .results .hd{display:flex;align-items:center;gap:8px;color:var(--gold);font-size:12px;font-weight:600;margin-bottom:12px}
+  .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .metric{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:10px;padding:12px}
+  .metric b{display:block;font-size:20px;color:var(--gold2);font-weight:600}
+  .metric span{font-size:11px;color:var(--muted)}
+  .arrow{position:absolute;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;background:var(--card);border:1px solid var(--line);color:var(--text);cursor:pointer;display:grid;place-items:center}
+  .arrow:hover{border-color:var(--gold)}
+  .arrow.prev{inset-inline-start:0}.arrow.next{inset-inline-end:0}
+  html[dir="rtl"] .arrow svg{transform:scaleX(-1)}
+  .dots{display:flex;justify-content:center;gap:6px;margin-top:18px}
+  .dots button{width:6px;height:6px;border-radius:999px;border:0;background:#3a362f;cursor:pointer;transition:.3s}
+  .dots button.on{width:20px;background:var(--gold)}
+
+  /* expertise */
+  .expertise{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .tile{padding:18px;min-height:110px;display:flex;flex-direction:column;justify-content:space-between;transition:.2s}
+  .tile:hover{border-color:var(--line2);transform:translateY(-2px)}
+  .tile b{font-size:13px;font-weight:600}
+  .tools{border-bottom:1px solid var(--line);padding-bottom:40px}
+  .tools .eyebrow{display:block;margin-bottom:16px}
+
+  .creds{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .creds h2{font-size:24px}
+  .creds .eyebrow{display:block;margin:8px 0 18px}
+  .skill{padding:10px 16px}
+  .skill .dot{width:26px;height:26px}
+
+  /* contact */
+  .contact{display:flex;gap:28px;align-items:center;padding:32px 36px;margin-bottom:60px}
+  .play{width:72px;height:72px;flex:none;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line2);background:radial-gradient(circle,rgba(201,168,106,.15),transparent 70%)}
+  .contact h2{margin:6px 0 12px}
+  .contact .links{display:flex;gap:22px;flex-wrap:wrap;font-size:13px}
+  .contact a{color:#d6d0c5;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+  .contact a:hover{color:var(--gold)}
+  footer{text-align:center;font-size:12px;color:var(--muted);padding:0 0 40px}
+
+  .wa{position:fixed;bottom:22px;inset-inline-end:22px;width:52px;height:52px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5);z-index:50}
+  .wa svg{width:28px;height:28px;fill:#fff}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:860px){
+    .hero,.value,.expertise,.creds,.slide{grid-template-columns:1fr}
+    .portrait{justify-self:start;max-width:260px;order:-1}
+    .stats{grid-template-columns:1fr 1fr}
+    .impact{grid-template-columns:1fr}
+    .tiles{grid-template-columns:1fr 1fr}
+    .metrics{grid-template-columns:1fr 1fr}
+    .carousel{padding:0}
+    .arrow{display:none}
+    .contact{flex-direction:column;align-items:flex-start}
+  }
+</style>
+</head>
+<body>
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 16v-3M11 16V9M15 16v-5M19 16V6"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></symbol>
+  <symbol id="i-dollar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8M12 6v12"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-mega" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3Z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+  <symbol id="i-funnel" viewBox="0 0 24 24"><path d="M22 3H2l8 9.5V19l4 2v-8.5L22 3Z"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 1 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></symbol>
+  <symbol id="i-lead" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4"/><path d="m16 16 2 2 4-4"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-2.1 6.4-6.4 2.1 2.1-6.4Z"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+  <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="m6 3 14 9-14 9Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-chevl" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+</svg>
+
+<button class="lang" id="langBtn" type="button">العربية</button>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="reveal">
+      <h1 data-i18n="name">Rani Samer</h1>
+      <div class="eyebrow" data-i18n="role">Digital Marketing Specialist</div>
+      <div class="tags" data-i18n="tags">Performance Marketing · Social Media · E-Commerce</div>
+      <div class="loc" data-i18n="loc">Dubai, UAE</div>
+      <p class="lead" data-i18n="lead">Building measurable digital growth through paid media, CRM automation, and customer journeys that turn attention into revenue.</p>
+      <div class="actions">
+        <a href="#contact" class="btn btn-gold" data-i18n="cta1">Contact Rani</a>
+        <a href="#expertise" class="btn btn-ghost" data-i18n="cta2">View expertise</a>
+      </div>
+    </div>
+    <!-- Put the photo at images/rani.jpg -->
+    <div class="portrait reveal"><img src="images/rani.jpg" alt="Rani Samer" onerror="this.style.display='none'"></div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="card stat reveal"><div class="icon-ring"><svg class="icon"><use href="#i-award"/></svg></div><div class="num" dir="ltr">4+</div><div class="lbl" data-i18n="s1">Years of experience</div></div>
+    <div class="card stat reveal"><div class="icon-ring"><svg class="icon"><use href="#i-chart"/></svg></div><div class="num" dir="ltr">SAR 150K+</div><div class="lbl" data-i18n="s2">Monthly ad budgets managed</div></div>
+    <div class="card stat reveal"><div class="icon-ring"><svg class="icon"><use href="#i-tag"/></svg></div><div class="num" dir="ltr">+5%</div><div class="lbl" data-i18n="s3">Retention growth in 8 months</div></div>
+    <div class="card stat reveal"><div class="icon-ring"><svg class="icon"><use href="#i-dollar"/></svg></div><div class="num" dir="ltr">7M+</div><div class="lbl" data-i18n="s4">Revenue from online ads</div></div>
+  </div>
+
+  <!-- VALUE -->
+  <section class="value">
+    <div class="reveal">
+      <h2 data-i18n="v_t">Growth strategy with the discipline to measure what matters.</h2>
+      <div class="eyebrow" data-i18n="v_e">Value Proposition</div>
+      <p data-i18n="v_p">Rani blends paid media, retention marketing, e-commerce, and customer journey design to help brands increase visibility, engagement, and revenue. The work spans acquisition and loyalty, with a consistent focus on turning data into decisions.</p>
+    </div>
+    <div class="card pillars reveal">
+      <div><svg class="icon"><use href="#i-target"/></svg><span class="eyebrow" data-i18n="p1e">Focus</span><div class="t" data-i18n="p1">Data-driven decisions</div></div>
+      <div><svg class="icon"><use href="#i-trend"/></svg><span class="eyebrow" data-i18n="p2e">Approach</span><div class="t" data-i18n="p2">Full funnel growth</div></div>
+      <div><svg class="icon"><use href="#i-users"/></svg><span class="eyebrow" data-i18n="p3e">Expertise</span><div class="t" data-i18n="p3">Paid media to loyalty</div></div>
+      <div><svg class="icon"><use href="#i-shield"/></svg><span class="eyebrow" data-i18n="p4e">Outcome</span><div class="t" data-i18n="p4">Measurable impact</div></div>
+    </div>
+  </section>
+
+  <!-- IMPACT -->
+  <section>
+    <div class="sec-head reveal">
+      <h2 data-i18n="i_t">Marketing that moves through the whole funnel.</h2>
+      <span class="eyebrow" data-i18n="i_e">Selected Impact</span>
+    </div>
+    <div class="impact">
+      <div class="card imp reveal">
+        <div class="imp-top"><div class="icon-ring"><svg class="icon"><use href="#i-users"/></svg></div><div><h3 data-i18n="c1t">Retention systems</h3><p data-i18n="c1s">Build loyalty and keep customers coming back.</p></div><span class="n">01</span></div>
+        <div class="blk"><span class="eyebrow" data-i18n="lbl_ch">Challenge</span><span data-i18n="c1c">Guests needed more relevant touchpoints after booking.</span></div>
+        <div class="blk"><span class="eyebrow" data-i18n="lbl_ac">Action</span><span data-i18n="c1a">Built automated CRM journeys across confirmation, cancellation, pre-arrival, retargeting, and triggers.</span></div>
+        <div class="outcome"><span class="eyebrow" data-i18n="lbl_out">Outcome</span><div data-i18n="c1o">Lifted customer retention by 13% within 6 months.</div></div>
+      </div>
+      <div class="card imp reveal">
+        <div class="imp-top"><div class="icon-ring"><svg class="icon"><use href="#i-mega"/></svg></div><div><h3 data-i18n="c2t">Revenue channels</h3><p data-i18n="c2s">Expand growth beyond core paid media.</p></div><span class="n">02</span></div>
+        <div class="blk"><span class="eyebrow" data-i18n="lbl_ch">Challenge</span><span data-i18n="c2c">Growth needed channels beyond core paid media.</span></div>
+        <div class="blk"><span class="eyebrow" data-i18n="lbl_ac">Action</span><span data-i18n="c2a">Developed affiliate and influencer campaigns tied to commercial goals.</span></div>
+        <div class="outcome"><span class="eyebrow" data-i18n="lbl_out">Outcome</span><div data-i18n="c2o">Contributed about 10% of annual digital revenue.</div></div>
+      </div>
+      <div class="card imp reveal">
+        <div class="imp-top"><div class="icon-ring"><svg class="icon"><use href="#i-funnel"/></svg></div><div><h3 data-i18n="c3t">Conversion flow</h3><p data-i18n="c3s">Remove friction and turn interest into action.</p></div><span class="n">03</span></div>
+        <div class="blk"><span class="eyebrow" data-i18n="lbl_ch">Challenge</span><span data-i18n="c3c">Interest was leaking before booking completion.</span></div>
+        <div class="blk"><span class="eyebrow" data-i18n="lbl_ac">Action</span><span data-i18n="c3a">Refined landing pages, funnel steps, and customer journey friction points.</span></div>
+        <div class="outcome"><span class="eyebrow" data-i18n="lbl_out">Outcome</span><div data-i18n="c3o">Improved conversion quality and reduced abandonment.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDIES -->
+  <section>
+    <div class="sec-head reveal">
+      <h2 data-i18n="cs_t">Proof of performance across hospitality, retail, and F&amp;B.</h2>
+      <span class="eyebrow" data-i18n="cs_e">Case Studies</span>
+      <p data-i18n="cs_p">Three focused growth stories showing how stronger creative, sharper targeting, CRM data, and cleaner conversion paths translated into measurable commercial results.</p>
+    </div>
+
+    <div class="carousel reveal">
+      <button class="arrow prev" type="button" aria-label="Previous"><svg class="icon"><use href="#i-chevl"/></svg></button>
+      <div class="viewport">
+        <div class="track" id="track">
+
+          <!-- CASE 01 -->
+          <article class="slide">
+            <div class="name">
+              <div class="icon-ring"><svg class="icon"><use href="#i-bed"/></svg></div>
+              <div>
+                <span class="eyebrow" data-i18n="cs1e">Case Study 01</span>
+                <h3>Palazzo Versace Dubai</h3>
+                <p class="goal" data-i18n="cs1g">Increase direct bookings and improve the performance of paid advertising campaigns.</p>
+              </div>
+            </div>
+            <div class="cs-grid">
+              <div class="cs-box"><span class="eyebrow" data-i18n="lbl_chs">Challenges</span><span data-i18n="cs1c">High booking acquisition cost · Low conversion rate from campaigns · Untapped customer database · Weak remarketing performance</span></div>
+              <div class="cs-box"><span class="eyebrow" data-i18n="lbl_st">Strategy</span><span data-i18n="cs1s">Improved ad creative quality and messaging · Optimized Meta and Google campaigns · Launched remarketing campaigns for previous visitors and guests · Used existing customer data for personalized targeting · Improved the landing page experience and booking flow</span></div>
+              <div class="cs-box results">
+                <div class="hd"><svg class="icon"><use href="#i-trend"/></svg><span data-i18n="cs1r">Results within 3 months</span></div>
+                <div class="metrics">
+                  <div class="metric"><b>+32%</b><span data-i18n="m_book">Bookings</span></div>
+                  <div class="metric"><b>-18%</b><span data-i18n="m_cpb">Cost per booking</span></div>
+                  <div class="metric"><b>+21%</b><span data-i18n="m_cr">Conversion rate</span></div>
+                  <div class="metric"><b>4.3X</b><span>ROAS</span></div>
+                  <div class="metric"><b>+35%</b><span data-i18n="m_eng">Engagement rate</span></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASE 02 — TODO: replace the placeholder text and numbers with the real case study -->
+          <article class="slide">
+            <div class="name">
+              <div class="icon-ring"><svg class="icon"><use href="#i-bag"/></svg></div>
+              <div>
+                <span class="eyebrow" data-i18n="cs2e">Case Study 02</span>
+                <h3>Retail Brand Name</h3>
+                <p class="goal">Write the main goal of this project here.</p>
+              </div>
+            </div>
+            <div class="cs-grid">
+              <div class="cs-box"><span class="eyebrow" data-i18n="lbl_chs">Challenges</span>Challenge 1 · Challenge 2 · Challenge 3</div>
+              <div class="cs-box"><span class="eyebrow" data-i18n="lbl_st">Strategy</span>Step 1 · Step 2 · Step 3</div>
+              <div class="cs-box results">
+                <div class="hd"><svg class="icon"><use href="#i-trend"/></svg><span>Results</span></div>
+                <div class="metrics">
+                  <div class="metric"><b>—</b><span>Metric</span></div>
+                  <div class="metric"><b>—</b><span>Metric</span></div>
+                  <div class="metric"><b>—</b><span>Metric</span></div>
+                  <div class="metric"><b>—</b><span>Metric</span></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASE 03 — TODO: replace the placeholder text and numbers with the real case study -->
+          <article class="slide">
+            <div class="name">
+              <div class="icon-ring"><svg class="icon"><use href="#i-cup"/></svg></div>
+              <div>
+                <span class="eyebrow" data-i18n="cs3e">Case Study 03</span>
+                <h3>F&amp;B Brand Name</h3>
+                <p class="goal">Write the main goal of this project here.</p>
+              </div>
+            </div>
+            <div class="cs-grid">
+              <div class="cs-box"><span class="eyebrow" data-i18n="lbl_chs">Challenges</span>Challenge 1 · Challenge 2 · Challenge 3</div>
+              <div class="cs-box"><span class="eyebrow" data-i18n="lbl_st">Strategy</span>Step 1 · Step 2 · Step 3</div>
+              <div class="cs-box results">
+                <div class="hd"><svg class="icon"><use href="#i-trend"/></svg><span>Results</span></div>
+                <div class="metrics">
+                  <div class="metric"><b>—</b><span>Metric</span></div>
+                  <div class="metric"><b>—</b><span>Metric</span></div>
+                  <div class="metric"><b>—</b><span>Metric</span></div>
+                  <div class="metric"><b>—</b><span>Metric</span></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+      <button class="arrow next" type="button" aria-label="Next"><svg class="icon"><use href="#i-chev"/></svg></button>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section>
+
+  <!-- EXPERTISE -->
+  <section class="expertise" id="expertise">
+    <div class="sec-head reveal">
+      <h2 data-i18n="e_t">The operating system behind the results.</h2>
+      <span class="eyebrow" data-i18n="e_e">Expertise</span>
+      <p data-i18n="e_p">A complete suite of marketing disciplines working together to drive measurable growth.</p>
+    </div>
+    <div class="tiles">
+      <div class="card tile reveal"><svg class="icon"><use href="#i-trend"/></svg><b data-i18n="t1">Performance Marketing</b></div>
+      <div class="card tile reveal"><svg class="icon"><use href="#i-mail"/></svg><b data-i18n="t2">CRM &amp; Email Automation</b></div>
+      <div class="card tile reveal"><svg class="icon"><use href="#i-msg"/></svg><b data-i18n="t3">Social Media Management</b></div>
+      <div class="card tile reveal"><svg class="icon"><use href="#i-cart"/></svg><b data-i18n="t4">E-Commerce Management</b></div>
+      <div class="card tile reveal"><svg class="icon"><use href="#i-lead"/></svg><b data-i18n="t5">Lead Generation &amp; CRO</b></div>
+      <div class="card tile reveal"><svg class="icon"><use href="#i-search"/></svg><b data-i18n="t6">SEO, SEM &amp; Analytics</b></div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <div class="tools reveal">
+    <span class="eyebrow" data-i18n="tools_e">Platforms &amp; Tools</span>
+    <div class="chips">
+      <span class="chip"><span class="dot">G</span>Google Ads</span>
+      <span class="chip"><span class="dot">∞</span>Meta Business Suite</span>
+      <span class="chip"><span class="dot">♪</span>TikTok Ads</span>
+      <span class="chip"><span class="dot">in</span>LinkedIn Ads</span>
+      <span class="chip"><span class="dot">▮</span>Google Analytics</span>
+      <span class="chip"><span class="dot">S</span>SEMrush</span>
+      <span class="chip"><span class="dot">M</span>Mailchimp</span>
+      <span class="chip"><span class="dot">MC</span>ManyChat</span>
+      <span class="chip"><span class="dot">Ps</span>Photoshop</span>
+      <span class="chip"><span class="dot">Ai</span>Illustrator</span>
+      <span class="chip"><span class="dot">Pr</span>Premiere Pro</span>
+    </div>
+  </div>
+
+  <!-- CREDENTIALS + SKILLS -->
+  <section class="creds">
+    <div class="reveal">
+      <h2 data-i18n="cr_t">Credentials that back our expertise.</h2>
+      <span class="eyebrow" data-i18n="cr_e">Certifications</span>
+      <div class="chips">
+        <span class="chip"><span class="dot">G</span>Google Ads</span>
+        <span class="chip"><span class="dot">▮</span>Google Analytics</span>
+        <span class="chip"><span class="dot">B</span>Bing Ads</span>
+        <span class="chip"><span class="dot">•</span>SEO</span>
+        <span class="chip"><span class="dot">•</span><span data-i18n="smm">Social Media Marketing</span></span>
+      </div>
+    </div>
+    <div class="reveal">
+      <h2 data-i18n="sk_t">Skills that drive smarter growth.</h2>
+      <span class="eyebrow" data-i18n="sk_e">Professional Strengths</span>
+      <div class="chips">
+        <span class="chip skill"><span class="dot"><svg class="icon" style="width:13px;height:13px"><use href="#i-compass"/></svg></span><span data-i18n="k1">Strategic Planning</span></span>
+        <span class="chip skill"><span class="dot"><svg class="icon" style="width:13px;height:13px"><use href="#i-users"/></svg></span><span data-i18n="k2">Leadership</span></span>
+        <span class="chip skill"><span class="dot"><svg class="icon" style="width:13px;height:13px"><use href="#i-bulb"/></svg></span><span data-i18n="k3">Creative Problem Solving</span></span>
+        <span class="chip skill"><span class="dot"><svg class="icon" style="width:13px;height:13px"><use href="#i-pulse"/></svg></span><span data-i18n="k4">Analytical Thinking</span></span>
+        <span class="chip skill"><span class="dot"><svg class="icon" style="width:13px;height:13px"><use href="#i-shuffle"/></svg></span><span data-i18n="k5">Adaptability</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <div class="card contact reveal" id="contact">
+    <div class="play"><svg class="icon" style="width:22px;height:22px"><use href="#i-play"/></svg></div>
+    <div>
+      <span class="eyebrow" data-i18n="ct_e">Contact</span>
+      <h2 data-i18n="ct_t">For brands that want growth to feel intentional.</h2>
+      <div class="links">
+        <a href="mailto:contact@ranisamer.com"><svg class="icon" style="width:15px;height:15px"><use href="#i-mail"/></svg>contact@ranisamer.com</a>
+        <a href="tel:+971552473989" dir="ltr"><svg class="icon" style="width:15px;height:15px"><use href="#i-phone"/></svg>+971 55 247 3989</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>© <span id="yr"></span> Rani Samer</footer>
+
+<a class="wa" href="https://wa.me/971552473989" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4ZM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+</a>
+
+<script>
+  // ---------- Arabic translations (edit here) ----------
+  const AR = {
+    name:"راني سامر",
+    role:"أخصائي تسويق رقمي",
+    tags:"التسويق بالأداء · السوشيال ميديا · التجارة الإلكترونية",
+    loc:"دبي، الإمارات",
+    lead:"أبني نموًا رقميًا قابلًا للقياس من خلال الإعلانات المدفوعة وأتمتة CRM ورحلات العملاء التي تحوّل الاهتمام إلى إيرادات.",
+    cta1:"تواصل مع راني", cta2:"استعرض الخبرات",
+    s1:"سنوات من الخبرة", s2:"ميزانيات إعلانية شهرية", s3:"نمو في الاحتفاظ بالعملاء خلال 8 أشهر", s4:"إيرادات من الإعلانات الرقمية",
+    v_t:"استراتيجية نمو بانضباط يقيس ما يهم فعلًا.", v_e:"القيمة المقدَّمة",
+    v_p:"يجمع راني بين الإعلانات المدفوعة وتسويق الاحتفاظ والتجارة الإلكترونية وتصميم رحلة العميل لمساعدة العلامات التجارية على زيادة الظهور والتفاعل والإيرادات. يمتد العمل من الاستقطاب إلى الولاء، مع تركيز دائم على تحويل البيانات إلى قرارات.",
+    p1e:"التركيز", p1:"قرارات مبنية على البيانات", p2e:"المنهج", p2:"نمو عبر كامل مسار التحويل", p3e:"الخبرة", p3:"من الإعلانات المدفوعة إلى الولاء", p4e:"النتيجة", p4:"أثر قابل للقياس",
+    i_t:"تسويق يتحرك عبر مسار التحويل بالكامل.", i_e:"أبرز النتائج",
+    lbl_ch:"التحدي", lbl_ac:"الإجراء", lbl_out:"النتيجة", lbl_chs:"التحديات", lbl_st:"الاستراتيجية",
+    c1t:"أنظمة الاحتفاظ", c1s:"بناء الولاء وإبقاء العملاء عائدين.", c1c:"احتاج الضيوف إلى نقاط تواصل أكثر ملاءمة بعد الحجز.", c1a:"بناء رحلات CRM مؤتمتة تشمل التأكيد والإلغاء وما قبل الوصول وإعادة الاستهداف والمحفّزات.", c1o:"رفع معدل الاحتفاظ بالعملاء بنسبة 13% خلال 6 أشهر.",
+    c2t:"قنوات الإيرادات", c2s:"توسيع النمو أبعد من الإعلانات المدفوعة الأساسية.", c2c:"احتاج النمو إلى قنوات تتجاوز الإعلانات المدفوعة الأساسية.", c2a:"تطوير حملات أفلييت ومؤثرين مرتبطة بالأهداف التجارية.", c2o:"ساهمت بنحو 10% من الإيرادات الرقمية السنوية.",
+    c3t:"مسار التحويل", c3s:"إزالة العوائق وتحويل الاهتمام إلى فعل.", c3c:"كان الاهتمام يتسرّب قبل إتمام الحجز.", c3a:"تحسين صفحات الهبوط وخطوات المسار ونقاط الاحتكاك في رحلة العميل.", c3o:"تحسين جودة التحويل وتقليل التخلي عن الحجز.",
+    cs_t:"إثبات أداء في الضيافة والتجزئة والمطاعم.", cs_e:"دراسات حالة",
+    cs_p:"ثلاث قصص نمو مركّزة توضح كيف تحوّلت الإبداعات الأقوى والاستهداف الأدق وبيانات CRM ومسارات التحويل الأنظف إلى نتائج تجارية قابلة للقياس.",
+    cs1e:"دراسة حالة 01", cs2e:"دراسة حالة 02", cs3e:"دراسة حالة 03",
+    cs1g:"زيادة الحجوزات المباشرة وتحسين أداء الحملات الإعلانية المدفوعة.",
+    cs1c:"ارتفاع تكلفة استقطاب الحجز · انخفاض معدل التحويل من الحملات · قاعدة بيانات عملاء غير مستغلة · ضعف أداء إعادة الاستهداف",
+    cs1s:"تحسين جودة الإعلانات والرسائل · تحسين حملات Meta وGoogle · إطلاق حملات إعادة استهداف للزوار والضيوف السابقين · استخدام بيانات العملاء الحالية لاستهداف مخصّص · تحسين تجربة صفحة الهبوط ومسار الحجز",
+    cs1r:"النتائج خلال 3 أشهر", m_book:"الحجوزات", m_cpb:"تكلفة الحجز", m_cr:"معدل التحويل", m_eng:"معدل التفاعل",
+    e_t:"المنظومة التي تقف وراء النتائج.", e_e:"الخبرات", e_p:"مجموعة متكاملة من تخصصات التسويق تعمل معًا لتحقيق نمو قابل للقياس.",
+    t1:"التسويق بالأداء", t2:"CRM وأتمتة البريد الإلكتروني", t3:"إدارة السوشيال ميديا", t4:"إدارة التجارة الإلكترونية", t5:"توليد العملاء المحتملين وتحسين التحويل", t6:"تحسين محركات البحث والتحليلات",
+    tools_e:"المنصات والأدوات",
+    cr_t:"شهادات تدعم خبرتنا.", cr_e:"الشهادات", smm:"تسويق السوشيال ميديا",
+    sk_t:"مهارات تقود نموًا أذكى.", sk_e:"نقاط القوة المهنية",
+    k1:"التخطيط الاستراتيجي", k2:"القيادة", k3:"حل المشكلات بإبداع", k4:"التفكير التحليلي", k5:"المرونة والتكيّف",
+    ct_e:"تواصل", ct_t:"للعلامات التي تريد نموًا مقصودًا ومدروسًا."
+  };
+
+  // ---------- Language toggle ----------
+  const nodes = document.querySelectorAll('[data-i18n]');
+  nodes.forEach(n => n.dataset.en = n.innerHTML);
+  const btn = document.getElementById('langBtn');
+  function setLang(lang){
+    const ar = lang === 'ar';
+    document.documentElement.lang = ar ? 'ar' : 'en';
+    document.documentElement.dir = ar ? 'rtl' : 'ltr';
+    nodes.forEach(n => { const k = n.dataset.i18n; n.innerHTML = ar && AR[k] ? AR[k] : n.dataset.en; });
+    btn.textContent = ar ? 'English' : 'العربية';
+    localStorage.setItem('lang', lang);
+    go(index);
+  }
+  btn.addEventListener('click', () => setLang(document.documentElement.lang === 'ar' ? 'en' : 'ar'));
+
+  // ---------- Carousel ----------
+  const track = document.getElementById('track');
+  const slides = track.children.length;
+  const dots = document.getElementById('dots');
+  let index = 0;
+  for (let i = 0; i < slides; i++){
+    const d = document.createElement('button');
+    d.type = 'button'; d.setAttribute('aria-label', 'Slide ' + (i + 1));
+    d.addEventListener('click', () => go(i));
+    dots.appendChild(d);
+  }
+  function go(i){
+    index = (i + slides) % slides;
+    const dir = document.documentElement.dir === 'rtl' ? 1 : -1;
+    track.style.transform = `translateX(${dir * index * 100}%)`;
+    [...dots.children].forEach((d, j) => d.classList.toggle('on', j === index));
+  }
+  document.querySelector('.arrow.prev').addEventListener('click', () => go(index - 1));
+  document.querySelector('.arrow.next').addEventListener('click', () => go(index + 1));
+
+  // swipe on mobile
+  let sx = null;
+  track.addEventListener('touchstart', e => sx = e.touches[0].clientX, {passive:true});
+  track.addEventListener('touchend', e => {
+    if (sx === null) return;
+    const dx = e.changedTouches[0].clientX - sx;
+    const rtl = document.documentElement.dir === 'rtl';
+    if (Math.abs(dx) > 40) go(index + ((dx < 0) !== rtl ? 1 : -1));
+    sx = null;
+  });
+
+  // ---------- Reveal on scroll ----------
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  setLang(localStorage.getItem('lang') || 'en');
+</script>
+</body>
+</html>
