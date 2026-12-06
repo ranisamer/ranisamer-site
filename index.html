@@ -102,7 +102,8 @@ html[lang=ar] .case .body h4{letter-spacing:0}
 @media(max-width:860px){.two{grid-template-columns:1fr}}
 .certs{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .certs li{display:flex;justify-content:space-between;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:15px}
-.certs li span{color:var(--mute);white-space:nowrap}
+.certs li span{color:var(--mute);text-align:end}
+.certs li span.ind{color:inherit;font-weight:600;text-align:start}
 .contact{background:var(--deep);color:#fff;border-radius:22px;padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
 .contact h2{font-size:clamp(32px,4vw,52px)}
 .contact p{color:#c9d6d2}
@@ -199,7 +200,7 @@ footer{padding:32px 0 48px;color:var(--mute);font-size:14px}
 <section id="work" style="padding-top:0">
   <div class="wrap">
     <div class="head reveal">
-      <div><span class="kick" data-i18n="w_k">Selected work</span><h2 data-i18n="w_t">Luxury hospitality, F&amp;B and multi-brand groups.</h2></div>
+      <div><span class="kick" data-i18n="w_k">Selected work</span><h2 data-i18n="w_t">Luxury hotels, restaurants, real estate and multi-brand groups.</h2></div>
     </div>
     <div class="work">
       <article class="case reveal">
@@ -259,18 +260,18 @@ footer{padding:32px 0 48px;color:var(--mute);font-size:14px}
     <div class="reveal">
       <span class="kick" data-i18n="ab_k">About</span>
       <h2 style="font-size:clamp(30px,3.6vw,46px);margin:10px 0 18px" data-i18n="ab_t">17 years in the UAE, 10+ in digital growth.</h2>
-      <p style="color:var(--mute)" data-i18n="ab_p1">I’ve worked inside a luxury hotel, a multi-brand group and agency teams, so I know how marketing looks from the owner’s side: every dirham has to come back.</p>
+      <p style="color:var(--mute)" data-i18n="ab_p1">I’ve worked with luxury hotels, restaurants, real estate and multi-brand groups, so I know how marketing looks from the owner’s side: every dirham has to come back.</p>
       <p style="color:var(--mute)" data-i18n="ab_p2">My background in design and video means I brief creative that actually performs, and my years in quality management mean I measure everything. Native Arabic, fluent English.</p>
     </div>
     <div class="reveal">
-      <span class="kick" data-i18n="cr_k">Credentials</span>
+      <span class="kick" data-i18n="cr_k">Industries I know</span>
       <ul class="certs" style="margin-top:16px">
-        <li>Google Ads<span>Google</span></li>
-        <li>Google Analytics<span>Google</span></li>
-        <li>Microsoft (Bing) Ads<span>Microsoft</span></li>
-        <li>Search Engine Optimization<span>Bayt</span></li>
-        <li>Social Media Marketing<span>Shaw Academy</span></li>
-        <li>Diploma in Graphic Design<span>An-Najah University</span></li>
+        <li><span class="ind" data-i18n="in1">Luxury hotels &amp; resorts</span><span data-i18n="in1s">Rooms, dining, spa, events</span></li>
+        <li><span class="ind" data-i18n="in2">Restaurants &amp; F&amp;B</span><span data-i18n="in2s">Footfall, delivery, promotions</span></li>
+        <li><span class="ind" data-i18n="in3">Real estate</span><span data-i18n="in3s">Leads for projects and units</span></li>
+        <li><span class="ind" data-i18n="in4">Multi-brand groups</span><span data-i18n="in4s">Several businesses, one team</span></li>
+        <li><span class="ind" data-i18n="in5">Media &amp; TV</span><span data-i18n="in5s">Audience growth</span></li>
+        <li><span class="ind" data-i18n="in6">Agencies</span><span data-i18n="in6s">Campaigns across client brands</span></li>
       </ul>
     </div>
   </div>
@@ -315,7 +316,7 @@ const AR = {
   sv2:"إعداد CRM والاحتفاظ بالعملاء", sv2p:"رحلات عملاء مقسمة وأتمتة ترجّع العملاء، وروبوتات محادثة بالذكاء الاصطناعي ترد وتحوّل.",
   sv3:"برامج المؤثرين", sv3p:"صناع محتوى نختارهم حسب جمهورهم، من الموضة والسفر للأكل واللايف ستايل، ونقيسهم بالإيرادات.",
   sv4:"تحليل النمو والاستشارات", sv4p:"مراجعة واضحة لمسار البيع والتتبع والميزانية، مع خطة يقدر فريقك ينفذها، وتدريب إذا احتجت.",
-  w_k:"أعمال مختارة", w_t:"ضيافة فاخرة، ومطاعم، ومجموعات متعددة العلامات.",
+  w_k:"أعمال مختارة", w_t:"فنادق فاخرة، ومطاعم، وعقارات، ومجموعات متعددة العلامات.",
   c1k:"ضيافة فاخرة", c1p:"تسويق رقمي وتسويق بالأداء للغرف والمطاعم والسبا والفعاليات في فندق فاخر يحمل علامة فيرساتشي.",
   lbl_did:"وش سويت", lbl_res:"النتائج",
   c1a:"أخطط وأحسّن أكثر من 400 ألف درهم شهرياً من الإعلانات على خمس منصات.",
@@ -328,7 +329,7 @@ const AR = {
   t_k:"الأدوات", t_t:"منصات أستخدمها كل أسبوع.",
   e_k:"الخبرات", e_t:"17 سنة في الإمارات.",
   j1:"مدير التسويق الرقمي بالأداء", j1d:"من 2023 للحين", j2:"تسويق رقمي وسوشال ميديا (مستقل)", j3:"تنفيذي تسويق رقمي وسوشال ميديا", j4:"مسوّق سوشال ميديا (مستقل)", j5:"مسؤول ضمان الجودة", j6:"مصمم جرافيك ومونتير فيديو",
-  cr_k:"الشهادات", ab_k:"عني", ab_t:"17 سنة في الإمارات، وأكثر من 10 في النمو الرقمي.", ab_p1:"اشتغلت داخل فندق فاخر ومجموعة متعددة العلامات ومع فرق وكالات، فأعرف التسويق من جهة صاحب الشغل: كل درهم لازم يرجع.", ab_p2:"خلفيتي في التصميم والفيديو تخليني أكتب بريف إبداعي يبيع، وسنيني في إدارة الجودة تخليني أقيس كل شي. عربي لغة أم، وإنجليزي بطلاقة.",
+  cr_k:"القطاعات اللي اشتغلت فيها", in1:"فنادق ومنتجعات فاخرة", in1s:"غرف، مطاعم، سبا، فعاليات", in2:"مطاعم وأغذية ومشروبات", in2s:"زيارات، توصيل، عروض", in3:"عقارات", in3s:"عملاء محتملين للمشاريع والوحدات", in4:"مجموعات متعددة العلامات", in4s:"عدة شركات بفريق واحد", in5:"إعلام وتلفزيون", in5s:"تنمية الجمهور", in6:"وكالات", in6s:"حملات لعدة علامات تجارية", ab_k:"عني", ab_t:"17 سنة في الإمارات، وأكثر من 10 في النمو الرقمي.", ab_p1:"اشتغلت مع فنادق فاخرة ومطاعم وعقارات ومجموعات متعددة العلامات، فأعرف التسويق من جهة صاحب الشغل: كل درهم لازم يرجع.", ab_p2:"خلفيتي في التصميم والفيديو تخليني أكتب بريف إبداعي يبيع، وسنيني في إدارة الجودة تخليني أقيس كل شي. عربي لغة أم، وإنجليزي بطلاقة.",
   ct_k:"تواصل", ct_t:"تبي نمو تقدر تقيسه؟", ct_p:"قولي عن شغلك وهدفك. أرد عليك بنفسي خلال يوم عمل، في الإمارات والخليج.", ct_b1:"راسلني واتساب", ct_b2:"أرسل إيميل",
   br:"علامات تجارية اشتغلت معها:", h_k:"طريقة شغلي", h_t:"من أول تحليل لنمو ثابت.", h1t:"تحليل", h1p:"أقرا الأرقام أول: الهوامش، ومسار التحويل، والتتبع، ووين الميزانية تضيع.", h2t:"خطة", h2p:"أحدد أهداف لكل مصدر إيراد، وأختار القنوات، وأوزع الميزانية.", h3t:"إطلاق واختبار", h3p:"أبني الحملات، وأختبر الإعلانات والجماهير، وأوقف اللي ما يبيع.", h4t:"توسيع وتقارير", h4p:"أنقل الميزانية للحملات الرابحة كل أسبوع، وأرفع تقارير تساعد الإدارة تقرر.",
   lbl_ch:"التحدي", c1ch:"تكلفة حجز عالية، وزيارات مدفوعة ما تتحول لحجوزات، وقاعدة بيانات ضيوف ما كانت مستغلة.",
