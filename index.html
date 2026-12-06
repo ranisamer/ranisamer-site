@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rani Samer — Digital Marketing Specialist</title>
-<meta name="description" content="Rani Samer — Digital Marketing Specialist in Dubai. Performance marketing, social media, CRM automation and e-commerce growth.">
+<title>Rani Samer | Digital Marketing Specialist</title>
+<meta name="description" content="Rani Samer, Digital Marketing Specialist in Dubai. Performance marketing, social media, CRM automation and e-commerce growth.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
@@ -309,7 +309,8 @@
             </div>
           </article>
 
-          <!-- CASE 02 — TODO: replace the placeholder text and numbers with the real case study -->
+          <!-- Case studies 02 and 03 are hidden until they have real content. Paste them back inside the track when ready.
+
           <article class="slide">
             <div class="name">
               <div class="icon-ring"><svg class="icon"><use href="#i-bag"/></svg></div>
@@ -334,7 +335,7 @@
             </div>
           </article>
 
-          <!-- CASE 03 — TODO: replace the placeholder text and numbers with the real case study -->
+          
           <article class="slide">
             <div class="name">
               <div class="icon-ring"><svg class="icon"><use href="#i-cup"/></svg></div>
@@ -358,6 +359,7 @@
               </div>
             </div>
           </article>
+-->
 
         </div>
       </div>
@@ -501,6 +503,8 @@
   const slides = track.children.length;
   const dots = document.getElementById('dots');
   let index = 0;
+  // One case study: no arrows or dots.
+  if (slides < 2) document.querySelectorAll('.arrow, #dots').forEach(el => el.hidden = true);
   for (let i = 0; i < slides; i++){
     const d = document.createElement('button');
     d.type = 'button'; d.setAttribute('aria-label', 'Slide ' + (i + 1));
