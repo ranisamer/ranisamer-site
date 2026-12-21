@@ -232,3 +232,8 @@ html[lang=ar] .score .big{font-family:'IBM Plex Sans Arabic',sans-serif}
 .ai li span{font-size:14.5px;color:#c9d6d2}
 @media(max-width:860px){.ai{grid-template-columns:1fr}}
 @media(max-width:520px){.ai ul{grid-template-columns:1fr}}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:24px 20px;align-items:start}
+.pgrid .wide{grid-column:span 2}
+@media(max-width:560px){.pgrid{grid-template-columns:1fr}.pgrid .wide{grid-column:auto}}
+.pgrid.two-up{grid-template-columns:1fr 1fr;align-items:center}
+@media(max-width:560px){.pgrid.two-up{grid-template-columns:1fr}}
