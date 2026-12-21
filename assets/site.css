@@ -255,3 +255,4 @@ html[lang=ar] .score .big{font-family:'IBM Plex Sans Arabic',sans-serif}
 .older[open] summary::before{content:"− "}
 .older .certs li{font-size:14px;padding:9px 14px}
 .older article{opacity:.85}
+.pgrid .full{grid-column:1/-1}
