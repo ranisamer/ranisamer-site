@@ -109,3 +109,15 @@ html[lang=ar] .v2 .head h2{font-family:'IBM Plex Sans Arabic',sans-serif;letter-
 .v2 .aff-list b{font:600 17px "Inter Tight",Inter,sans-serif;border:1px solid rgba(233,213,168,.45);border-radius:999px;padding:10px 18px;color:#fff}
 .v2 .aff-list span{flex-basis:100%;color:rgba(255,255,255,.6);font-size:14px;margin-top:4px}
 @media (max-width:780px){.v2 .aff{grid-template-columns:1fr;padding:26px 22px}}
+
+.v2 .stk-h{font:600 13px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute,#6b6f6c);margin:26px 0 12px}
+.v2 .stack{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.v2 .st{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid rgba(11,13,12,.08);border-radius:8px;padding:16px 18px}
+.v2 .st i{flex:none;width:46px;height:46px;border-radius:10px;display:grid;place-items:center;font:700 17px "Inter Tight",Inter,sans-serif;font-style:normal}
+.v2 .st svg{width:24px;height:24px}
+.v2 .st b{display:block;font:600 16px "Inter Tight",Inter,sans-serif;color:var(--night)}
+.v2 .st span{display:block;font-size:13.5px;color:#5d625f;line-height:1.35;margin-top:2px}
+@media (max-width:980px){.v2 .stack{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.v2 .stack{grid-template-columns:1fr}}
+@media (min-width:981px){.v2 .stack.three{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:520px){.v2 .stack,.v2 .stack.three{grid-template-columns:1fr 1fr;gap:10px}.v2 .st{flex-direction:column;align-items:flex-start;gap:10px;padding:14px}.v2 .st i{width:40px;height:40px}.v2 .st b{font-size:15px}.v2 .st span{font-size:12.5px}}
