@@ -19,7 +19,7 @@
 
 ## Experience
 Palazzo Versace Dubai, Al Madani Group, Charleys Philly Steaks, Audiences.agency, Sana TV
-Products built with Claude (2026): FillOwl, a local-first Chrome/Edge extension for text shortcuts and form autofill; PenHired (https://penhired.com), an ATS resume checker and resume-writing website.
+Products built with Claude (2026): FillOwl, a local-first Chrome/Edge extension live on the Chrome Web Store for text shortcuts and form autofill; PenHired (https://penhired.com), an ATS resume checker and resume-writing website.
 
 ## Links
 - Portfolio and contact: https://ranisamer.com/
